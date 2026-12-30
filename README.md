@@ -7,8 +7,6 @@ about ten years of NSE data, and then a skeptic agent plans and runs attacks aga
 round by round, until it has enough evidence. You get a robustness score, a technical verdict
 and a full trace of every decision.
 
-- **Live app:** _add your Streamlit URL here_
-- **Demo video:** _add your video link here_
 
 > Not investment advice. Skeptic tests ideas on past data; it does not predict or recommend trades.
 

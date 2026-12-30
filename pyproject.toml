@@ -1,0 +1,9 @@
+[project]
+name = "skeptic"
+version = "0.1.0"
+description = "An adversarial AI agent that tests trading ideas and tries to prove them wrong."
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

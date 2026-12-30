@@ -1,0 +1,9 @@
+pandas>=2.0
+numpy>=1.26
+pyarrow>=14
+yfinance>=0.2.40
+pydantic>=2.5
+anthropic>=0.40
+pytest>=8
+openai>=1.40
+streamlit>=1.40

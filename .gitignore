@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Local run history (recreated automatically)
+skeptic_runs.db
+
+# Secrets: never commit keys
+.streamlit/secrets.toml
+.env
+
+# NOTE: data_cache/ is committed on purpose. It is the price snapshot the deployed
+# app reads (SKEPTIC_OFFLINE=1), so the demo never depends on live Yahoo downloads.
+
+# Packaging
+*.egg-info/
